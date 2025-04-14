@@ -1,4 +1,4 @@
-Bill Of Materials:
+Bill Of Materials:<br>
 Nema 17 Stepper Motor ~$13
 42 57 Stepper Motor Driver Controller Integrated Board Forward/Reverse Pulse Speed Angle Control Module PLC Serial Communication ~$25
 24v (Can use 5V-30V) Wall Wart power supply
